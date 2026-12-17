@@ -1,0 +1,28 @@
+{
+    "name": "nwidart/buku",
+    "description": "Modul Buku: CRUD Inertia (admin) dan daftar buku (user)",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Buku\\": "app/",
+            "Modules\\Buku\\Database\\Factories\\": "database/factories/",
+            "Modules\\Buku\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Buku\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "Produk",
+    "alias": "produk",
+    "description": "Modul Produk: CRUD Inertia produk hasil tani + upload foto dan sertifikat (admin)",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Produk\\Providers\\ProdukServiceProvider"],
+    "files": []
+}

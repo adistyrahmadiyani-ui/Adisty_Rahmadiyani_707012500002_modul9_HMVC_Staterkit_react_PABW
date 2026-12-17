@@ -1,0 +1,9 @@
+{
+    "name": "Profil",
+    "alias": "profil",
+    "description": "Modul Profil: menampilkan profil pengguna yang sedang login",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Profil\\Providers\\ProfilServiceProvider"],
+    "files": []
+}

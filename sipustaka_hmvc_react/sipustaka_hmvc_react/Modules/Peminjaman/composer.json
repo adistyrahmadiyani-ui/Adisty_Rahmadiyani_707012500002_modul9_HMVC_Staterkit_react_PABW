@@ -1,0 +1,28 @@
+{
+    "name": "nwidart/peminjaman",
+    "description": "Modul Peminjaman: CRUD AJAX (fetch) + upload bukti peminjaman",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Peminjaman\\": "app/",
+            "Modules\\Peminjaman\\Database\\Factories\\": "database/factories/",
+            "Modules\\Peminjaman\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Peminjaman\\Tests\\": "tests/"
+        }
+    }
+}

@@ -1,0 +1,9 @@
+{
+    "name": "Agrilink",
+    "alias": "agrilink",
+    "description": "Modul Agrilink: katalog publik hasil tani dan daftar petani",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Agrilink\\Providers\\AgrilinkServiceProvider"],
+    "files": []
+}

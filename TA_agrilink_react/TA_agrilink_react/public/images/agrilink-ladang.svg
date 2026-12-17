@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" fill="none">
+    <defs>
+        <linearGradient id="sky" x1="600" y1="0" x2="600" y2="610" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#B8D9B4" />
+            <stop offset="1" stop-color="#F1D99C" />
+        </linearGradient>
+        <linearGradient id="field" x1="600" y1="390" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#79A85B" />
+            <stop offset="1" stop-color="#244E37" />
+        </linearGradient>
+        <linearGradient id="water" x1="600" y1="570" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#B6D7B5" />
+            <stop offset="1" stop-color="#719B72" />
+        </linearGradient>
+    </defs>
+    <rect width="1200" height="900" fill="url(#sky)" />
+    <circle cx="934" cy="175" r="80" fill="#F5D17A" opacity=".92" />
+    <path d="m0 400 160-130 170 142 154-180 170 181 148-146 190 139 132-131 76 74v214H0V400Z" fill="#71916B" opacity=".8" />
+    <path d="m0 492 170-129 184 142 154-178 181 166 157-135 179 146 175-132v205H0V492Z" fill="#547B53" />
+    <path d="M0 550c189-70 367-73 557-9 206 70 427 78 643 6v353H0V550Z" fill="url(#field)" />
+    <path d="M0 615c206-78 397-67 583 2 207 77 408 84 617 4" stroke="#B8C87C" stroke-width="17" opacity=".9" />
+    <path d="M0 701c202-76 394-60 576 9 210 79 424 79 624-1" stroke="#CAD18A" stroke-width="14" opacity=".8" />
+    <path d="M0 786c205-70 391-50 571 15 213 77 422 73 629-5" stroke="#A8C77B" stroke-width="12" opacity=".75" />
+    <path d="M76 900c64-131 117-184 192-250M188 900c57-108 107-154 166-208M1053 900c-40-123-82-182-151-245M933 900c-42-102-78-150-135-198" stroke="url(#water)" stroke-width="18" opacity=".9" />
+    <g fill="#315B3D">
+        <path d="M88 548c-9-67 6-124 44-171 12 70-2 126-44 171Z" />
+        <path d="M132 559c3-66 30-118 79-154-3 71-29 122-79 154Z" />
+        <path d="M1040 520c-9-72 7-134 50-186 12 76-5 138-50 186Z" />
+        <path d="M1087 535c1-65 27-118 74-156 0 71-25 123-74 156Z" />
+    </g>
+    <g stroke="#E4D18A" stroke-width="7" stroke-linecap="round" opacity=".8">
+        <path d="M117 603v46m27-53v52m872-58v47m-26-52v45" />
+        <path d="M281 742v41m31-37v45m574-39v44m-27-50v42" />
+    </g>
+</svg>

@@ -1,0 +1,9 @@
+{
+    "name": "Pesanan",
+    "alias": "pesanan",
+    "description": "Modul Pesanan: CRUD AJAX (fetch) + upload bukti pembayaran",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Pesanan\\Providers\\PesananServiceProvider"],
+    "files": []
+}

@@ -1,0 +1,28 @@
+{
+    "name": "nwidart/agrilink",
+    "description": "Modul Agrilink: katalog publik hasil tani dan daftar petani",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Agrilink\\": "app/",
+            "Modules\\Agrilink\\Database\\Factories\\": "database/factories/",
+            "Modules\\Agrilink\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Agrilink\\Tests\\": "tests/"
+        }
+    }
+}

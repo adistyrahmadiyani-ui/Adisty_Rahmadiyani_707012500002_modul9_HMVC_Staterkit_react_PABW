@@ -1,0 +1,9 @@
+{
+    "name": "Buku",
+    "alias": "buku",
+    "description": "Modul Buku: CRUD Inertia (admin) dan daftar buku (user)",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Buku\\Providers\\BukuServiceProvider"],
+    "files": []
+}

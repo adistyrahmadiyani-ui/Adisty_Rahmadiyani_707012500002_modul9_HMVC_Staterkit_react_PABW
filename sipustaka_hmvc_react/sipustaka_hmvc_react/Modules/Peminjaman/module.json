@@ -1,0 +1,9 @@
+{
+    "name": "Peminjaman",
+    "alias": "peminjaman",
+    "description": "Modul Peminjaman: CRUD AJAX (fetch) + upload bukti peminjaman",
+    "keywords": [],
+    "priority": 0,
+    "providers": ["Modules\\Peminjaman\\Providers\\PeminjamanServiceProvider"],
+    "files": []
+}

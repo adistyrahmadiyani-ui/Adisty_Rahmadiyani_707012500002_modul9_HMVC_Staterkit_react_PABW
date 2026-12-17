@@ -1,0 +1,28 @@
+{
+    "name": "nwidart/pesanan",
+    "description": "Modul Pesanan: CRUD AJAX (fetch) + upload bukti pembayaran",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "n.widart@gmail.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\Pesanan\\": "app/",
+            "Modules\\Pesanan\\Database\\Factories\\": "database/factories/",
+            "Modules\\Pesanan\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\Pesanan\\Tests\\": "tests/"
+        }
+    }
+}
